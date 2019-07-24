@@ -4,4 +4,5 @@
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
  * [处理视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
    * [读取视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
+   * [处理视频帧](https://github.com/sumpig/OpenCV/wiki/处理视频帧)
    * [写入视频帧](https://github.com/sumpig/OpenCV/wiki/写入视频帧)
