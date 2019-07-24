@@ -2,3 +2,5 @@
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
+ * [处理视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
+   * [读取视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
