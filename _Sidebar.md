@@ -3,6 +3,7 @@
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
    * [尺度不变特征的检测](https://github.com/sumpig/OpenCV/wiki/尺度不变特征的检测)
+   * [多尺度 FAST 特征的检测](https://github.com/sumpig/OpenCV/wiki/多尺度 FAST 特征的检测)
  * [处理视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
    * [读取视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
    * [处理视频帧](https://github.com/sumpig/OpenCV/wiki/处理视频帧)
