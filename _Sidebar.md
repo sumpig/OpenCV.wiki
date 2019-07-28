@@ -6,7 +6,7 @@
    * [多尺度FAST特征的检测](https://github.com/sumpig/OpenCV/wiki/多尺度FAST特征的检测)
  * [描述和匹配兴趣点](https://github.com/sumpig/OpenCV/wiki/局部模板匹配)
    * [局部模板匹配](https://github.com/sumpig/OpenCV/wiki/局部模板匹配)
-   * [描述并匹配局部强度值模式](https://github.com/sumpig/OpenCV/wiki/描述并匹配局部强度值模式]
+   * [描述并匹配局部强度值模式](https://github.com/sumpig/OpenCV/wiki/描述并匹配局部强度值模式)
    * [用二值描述子匹配关键点](https://github.com/sumpig/OpenCV/wiki/用二值描述子匹配关键点)
  * [处理视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
    * [读取视频序列](https://github.com/sumpig/OpenCV/wiki/读取视频序列)
