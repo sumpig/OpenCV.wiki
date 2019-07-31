@@ -4,6 +4,8 @@
    * [用指针扫描图像](https://github.com/sumpig/OpenCV/wiki/用指针扫描图像)
    * [用迭代器扫描图像](https://github.com/sumpig/OpenCV/wiki/用迭代器扫描图像)
    * [扫描图像并访问相邻像素](https://github.com/sumpig/OpenCV/wiki/扫描图像并访问相邻像素)
+   * [实现简单的图像运算](https://github.com/sumpig/OpenCV/wiki/实现简单的图像运算)
+   * [图像重映射](https://github.com/sumpig/OpenCV/wiki/图像重映射)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
