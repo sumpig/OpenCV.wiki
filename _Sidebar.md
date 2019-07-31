@@ -3,6 +3,7 @@
    * [访问像素值](https://github.com/sumpig/OpenCV/wiki/访问像素值)
    * [用指针扫描图像](https://github.com/sumpig/OpenCV/wiki/用指针扫描图像)
    * [用迭代器扫描图像](https://github.com/sumpig/OpenCV/wiki/用迭代器扫描图像)
+   * [扫描图像并访问相邻像素](https://github.com/sumpig/OpenCV/wiki/扫描图像并访问相邻像素)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
