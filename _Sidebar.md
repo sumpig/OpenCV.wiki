@@ -9,6 +9,8 @@
  * [用直方图统计像素](https://github.com/sumpig/OpenCV/wiki/计算图像直方图)
    * [计算图像直方图](https://github.com/sumpig/OpenCV/wiki/计算图像直方图)
    * [利用查找表修改图像外观](https://github.com/sumpig/OpenCV/wiki/利用查找表修改图像外观)
+   * [直方图均衡化](https://github.com/sumpig/OpenCV/wiki/直方图均衡化)
+   * [反向投影直方图检测特定图像内容](https://github.com/sumpig/OpenCV/wiki/反向投影直方图检测特定图像内容)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
