@@ -12,6 +12,7 @@
    * [直方图均衡化](https://github.com/sumpig/OpenCV/wiki/直方图均衡化)
    * [反向投影直方图检测特定图像内容](https://github.com/sumpig/OpenCV/wiki/反向投影直方图检测特定图像内容)
    * [用均值平移算法查找目标](https://github.com/sumpig/OpenCV/wiki/用均值平移算法查找目标)
+   * [比较直方图搜索相似图像](https://github.com/sumpig/OpenCV/wiki/比较直方图搜索相似图像)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
