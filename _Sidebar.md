@@ -16,6 +16,7 @@
    * [用积分图像统计像素](https://github.com/sumpig/OpenCV/wiki/用积分图像统计像素)
  * [用形态学运算变换图像](https://github.com/sumpig/OpenCV/wiki/腐蚀和膨胀图像)
    * [腐蚀和膨胀图像](https://github.com/sumpig/OpenCV/wiki/腐蚀和膨胀图像)
+   * [开启和闭合图像](https://github.com/sumpig/OpenCV/wiki/开启和闭合图像)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
