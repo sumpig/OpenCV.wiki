@@ -18,6 +18,7 @@
    * [腐蚀和膨胀图像](https://github.com/sumpig/OpenCV/wiki/腐蚀和膨胀图像)
    * [开启和闭合图像](https://github.com/sumpig/OpenCV/wiki/开启和闭合图像)
    * [在灰度图像中应用形态学运算](https://github.com/sumpig/OpenCV/wiki/在灰度图像中应用形态学运算)
+   * [用分水岭算法实现图像分割](https://github.com/sumpig/OpenCV/wiki/用分水岭算法实现图像分割)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
