@@ -23,6 +23,8 @@
  * [图像滤波](https://github.com/sumpig/OpenCV/wiki/低通滤波器)
    * [低通滤波器](https://github.com/sumpig/OpenCV/wiki/低通滤波器)
    * [用滤波器进行缩减像素采样](https://github.com/sumpig/OpenCV/wiki/用滤波器进行缩减像素采样)
+   * [中值滤波器](https://github.com/sumpig/OpenCV/wiki/中值滤波器)
+   * [用定向滤波器检测边缘](https://github.com/sumpig/OpenCV/wiki/用定向滤波器检测边缘)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
