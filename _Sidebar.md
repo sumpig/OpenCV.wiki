@@ -28,6 +28,7 @@
    * [计算拉普拉斯算子](https://github.com/sumpig/OpenCV/wiki/计算拉普拉斯算子)
  * [提取直线、轮廓和区域](https://github.com/sumpig/OpenCV/wiki/用Canny算子检测图像轮廓)
    * [用Canny算子检测图像轮廓](https://github.com/sumpig/OpenCV/wiki/用Canny算子检测图像轮廓)
+   * [用霍夫变换检测直线](https://github.com/sumpig/OpenCV/wiki/用霍夫变换检测直线)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
