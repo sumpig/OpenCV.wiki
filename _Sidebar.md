@@ -31,6 +31,7 @@
    * [用霍夫变换检测直线](https://github.com/sumpig/OpenCV/wiki/用霍夫变换检测直线)
    * [点集的直线拟合](https://github.com/sumpig/OpenCV/wiki/点集的直线拟合)
    * [提取连续区域](https://github.com/sumpig/OpenCV/wiki/提取连续区域)
+   * [计算区域的形状描述子](https://github.com/sumpig/OpenCV/wiki/计算区域的形状描述子)
  * [检测兴趣点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [检测角点](https://github.com/sumpig/OpenCV/wiki/检测角点)
    * [快速检测特征点](https://github.com/sumpig/OpenCV/wiki/快速检测特征点)
