@@ -14,6 +14,8 @@
    * [用均值平移算法查找目标](https://github.com/sumpig/OpenCV/wiki/用均值平移算法查找目标)
    * [比较直方图搜索相似图像](https://github.com/sumpig/OpenCV/wiki/比较直方图搜索相似图像)
    * [用积分图像统计像素](https://github.com/sumpig/OpenCV/wiki/用积分图像统计像素)
+ * [处理图像的颜色](https://github.com/sumpig/OpenCV/wiki/用策略设计模式比较颜色)
+   * [用策略设计模式比较颜色](https://github.com/sumpig/OpenCV/wiki/用策略设计模式比较颜色)
  * [用形态学运算变换图像](https://github.com/sumpig/OpenCV/wiki/腐蚀和膨胀图像)
    * [腐蚀和膨胀图像](https://github.com/sumpig/OpenCV/wiki/腐蚀和膨胀图像)
    * [开启和闭合图像](https://github.com/sumpig/OpenCV/wiki/开启和闭合图像)
