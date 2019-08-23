@@ -32,6 +32,6 @@ int main()
 }
 ```
 
-![original](https://github.com/sumpig/OpenCV/blob/master/%E5%AE%9E%E7%94%A8%E6%A1%88%E4%BE%8B/pictures/original.png)
-![result](https://github.com/sumpig/OpenCV/blob/master/%E5%AE%9E%E7%94%A8%E6%A1%88%E4%BE%8B/pictures/result.png)
-![foreground](https://github.com/sumpig/OpenCV/blob/master/%E5%AE%9E%E7%94%A8%E6%A1%88%E4%BE%8B/pictures/foreground.png)
+![original](https://github.com/sumpig/OpenCV/blob/master/%E5%AE%9E%E7%94%A8%E6%A1%88%E4%BE%8B/pictures/original1.png)
+![result](https://github.com/sumpig/OpenCV/blob/master/%E5%AE%9E%E7%94%A8%E6%A1%88%E4%BE%8B/pictures/result1.png)
+![foreground](https://github.com/sumpig/OpenCV/blob/master/%E5%AE%9E%E7%94%A8%E6%A1%88%E4%BE%8B/pictures/foreground1.png)
